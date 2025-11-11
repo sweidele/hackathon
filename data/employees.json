@@ -1,0 +1,225 @@
+{
+  "version": "1.0",
+  "people": [
+    {
+      "UserID": "C850425",
+      "Vorname": "Peter",
+      "Nachname": "Griffin",
+      "PreferredName": "Peter",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "Produkt Brokerarbeitsplatz",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R4.A",
+      "Image": "assets/people/C850425.png"
+    },
+    {
+      "UserID": "C864939",
+      "Vorname": "Lois",
+      "Nachname": "Griffin",
+      "PreferredName": "Lois",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "HR",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C864939.png"
+    },
+    {
+      "UserID": "C977551",
+      "Vorname": "Meg",
+      "Nachname": "Griffin",
+      "PreferredName": "Meg",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "Controlling",
+      "OrganisationalUnitShortText": "WIN 4",
+      "OfficeNumber": "R4.C",
+      "Image": "assets/people/C977551.png"
+    },
+    {
+      "UserID": "C793308",
+      "Vorname": "Chris",
+      "Nachname": "Griffin",
+      "PreferredName": "Chris",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "Controlling",
+      "OrganisationalUnitShortText": "WIN 4",
+      "OfficeNumber": "R4.A",
+      "Image": "assets/people/C793308.png"
+    },
+    {
+      "UserID": "C503262",
+      "Vorname": "Stewie",
+      "Nachname": "Griffin",
+      "PreferredName": "Stewie",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "IT Support",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R4.C",
+      "Image": "assets/people/C503262.png"
+    },
+    {
+      "UserID": "C696840",
+      "Vorname": "Brian",
+      "Nachname": "Griffin",
+      "PreferredName": "Brian",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "Controlling",
+      "OrganisationalUnitShortText": "WISH B",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C696840.png"
+    },
+    {
+      "UserID": "C329701",
+      "Vorname": "Glenn",
+      "Nachname": "Quagmire",
+      "PreferredName": "Glenn",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "IT Support",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R4.A",
+      "Image": "assets/people/C329701.png"
+    },
+    {
+      "UserID": "C437204",
+      "Vorname": "Cleveland",
+      "Nachname": "Brown",
+      "PreferredName": "Cleveland",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "Finanzen",
+      "OrganisationalUnitShortText": "WIN 3",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C437204.png"
+    },
+    {
+      "UserID": "C285313",
+      "Vorname": "Joe",
+      "Nachname": "Swanson",
+      "PreferredName": "Joe",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "Finanzen",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C285313.png"
+    },
+    {
+      "UserID": "C281073",
+      "Vorname": "Bonnie",
+      "Nachname": "Swanson",
+      "PreferredName": "Bonnie",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "Finanzen",
+      "OrganisationalUnitShortText": "WISH B",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C281073.png"
+    },
+    {
+      "UserID": "C944303",
+      "Vorname": "Mort",
+      "Nachname": "Goldman",
+      "PreferredName": "Mort",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "Controlling",
+      "OrganisationalUnitShortText": "WIN 3",
+      "OfficeNumber": "R4.A",
+      "Image": "assets/people/C944303.png"
+    },
+    {
+      "UserID": "C484402",
+      "Vorname": "John",
+      "Nachname": "Herbert",
+      "PreferredName": "John",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "Controlling",
+      "OrganisationalUnitShortText": "WIN 3",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C484402.png"
+    },
+    {
+      "UserID": "C510055",
+      "Vorname": "Tom",
+      "Nachname": "Tucker",
+      "PreferredName": "Tom",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "Controlling",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C510055.png"
+    },
+    {
+      "UserID": "C727241",
+      "Vorname": "Tricia",
+      "Nachname": "Takanawa",
+      "PreferredName": "Tricia",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "Finanzen",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R4.A",
+      "Image": "assets/people/C727241.png"
+    },
+    {
+      "UserID": "C979440",
+      "Vorname": "Carter",
+      "Nachname": "Pewterschmidt",
+      "PreferredName": "Carter",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "HR",
+      "OrganisationalUnitShortText": "WIN 3",
+      "OfficeNumber": "R4.C",
+      "Image": "assets/people/C979440.png"
+    },
+    {
+      "UserID": "C343705",
+      "Vorname": "Babs",
+      "Nachname": "Pewterschmidt",
+      "PreferredName": "Babs",
+      "Gender": "M",
+      "OrganisationalUnitTextDE": "IT Support",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R4.A",
+      "Image": "assets/people/C343705.png"
+    },
+    {
+      "UserID": "C728261",
+      "Vorname": "Adam",
+      "Nachname": "West",
+      "PreferredName": "Adam",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "Controlling",
+      "OrganisationalUnitShortText": "WISH 5",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C728261.png"
+    },
+    {
+      "UserID": "C527387",
+      "Vorname": "Elmer",
+      "Nachname": "Hartman",
+      "PreferredName": "Elmer",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "Produkt Brokerarbeitsplatz",
+      "OrganisationalUnitShortText": "WIN 3",
+      "OfficeNumber": "R4.C",
+      "Image": "assets/people/C527387.png"
+    },
+    {
+      "UserID": "C475517",
+      "Vorname": "Consuela",
+      "Nachname": "De La Morrela",
+      "PreferredName": "Consuela",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "IT Support",
+      "OrganisationalUnitShortText": "WISH B",
+      "OfficeNumber": "R4.C",
+      "Image": "assets/people/C475517.png"
+    },
+    {
+      "UserID": "C178025",
+      "Vorname": "Ernie",
+      "Nachname": "the Giant Chicken",
+      "PreferredName": "Ernie",
+      "Gender": "F",
+      "OrganisationalUnitTextDE": "IT Support",
+      "OrganisationalUnitShortText": "WIN 3",
+      "OfficeNumber": "R3.B",
+      "Image": "assets/people/C178025.png"
+    }
+  ]
+}
